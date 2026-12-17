@@ -6,7 +6,7 @@ Sınıf başına sadece 200 eğitim görüntüsü var. Bu yüzden sıfırdan mod
 
 ## Veri
 
-- **Kaynak:** [Imagewoof](https://github.com/fastai/imagenette) (fast.ai) veri setinden alınmış küçük bir alt küme (`imagewoof200.zip`)
+- **Kaynak:** Kaggle, Atil Samancıoğlu'nun veri seti (`imagewoof200.zip`)
 - **Boyut:** 2.480 RGB görüntü, 10 sınıf
 
 | | Sınıf başına | Toplam |
@@ -56,10 +56,3 @@ Augmentation kullanılmadı.
 - Train ve test doğruluğu arasındaki fark yaklaşık 3,5 puan. Sadece 12.810 parametre eğitildiği için ciddi bir overfitting yok.
 
 Not: Doğruluk değerleri batch ortalamasıdır. Test seti 15 tam batch'e bölündüğü için test doğruluğu gerçek doğrulukla aynıdır (427 / 480).
-
-## Geliştirme fikirleri
-
-- Train setine augmentation (rastgele kırpma, yatay çevirme) eklemek.
-- Son birkaç `features` bloğunu açıp düşük learning rate ile (örneğin `1e-4`) fine-tuning yapmak.
-- Confusion matrix ile hangi ırkların karıştırıldığını incelemek (terrier türleri büyük ihtimalle birbirine karışıyor).
-- Validation seti ayırıp en iyi epoch'u ona göre seçmek.
